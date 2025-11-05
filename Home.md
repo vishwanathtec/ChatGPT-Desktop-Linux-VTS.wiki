@@ -1,15 +1,34 @@
-# 🧠 ChatGPT Desktop — Vishwanath Tec Systems (VTS)
+<p align="center">
+  <picture>
+    <source srcset="https://raw.githubusercontent.com/vtsadmin/ChatGPT-Desktop-Linux-VTS/main/assets/chatgpt-vts-symbol.svg" type="image/svg+xml">
+    <img src="https://raw.githubusercontent.com/vtsadmin/ChatGPT-Desktop-Linux-VTS/main/assets/chatgpt-vts-logo.png" alt="ChatGPT Desktop VTS Logo" width="120">
+  </picture>
+</p>
+
+<h1 align="center">🧠 ChatGPT Desktop — Vishwanath Tec Systems (VTS)</h1>
+
+<p align="center">
+  <b>Lightweight • Privacy-Friendly • Linux-Native ChatGPT Launcher</b><br>
+  <a href="https://github.com/vtsadmin/ChatGPT-Desktop-Linux-VTS/releases/latest">⬇️ Download Latest Release</a> •
+  <a href="https://github.com/vtsadmin/ChatGPT-Desktop-Linux-VTS">🌐 Visit Project Page</a> •
+  <a href="https://shrtx.in">🏠 Vishwanath Tec Systems</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Maintained%20by-Vishwanath%20Tec%20Systems-blue?style=for-the-badge">
+  <img src="https://img.shields.io/github/license/vtsadmin/ChatGPT-Desktop-Linux-VTS?style=for-the-badge">
+  <img src="https://img.shields.io/github/v/release/vtsadmin/ChatGPT-Desktop-Linux-VTS?style=for-the-badge&color=brightgreen">
+</p>
+
+---
 
 Welcome to the official Wiki for **ChatGPT Desktop (VTS Edition)** — a lightweight, privacy-friendly ChatGPT launcher for Linux.
-
-[👉 Download Latest Release](https://github.com/vtsadmin/ChatGPT-Desktop-Linux-VTS/releases/latest)  
-[🌐 Visit Project Page](https://github.com/vtsadmin/ChatGPT-Desktop-Linux-VTS)
 
 ---
 
 ### 💡 What is ChatGPT Desktop?
-ChatGPT Desktop (VTS) allows you to run ChatGPT in a **native-like desktop window** on Linux without using Electron or any heavy framework.  
-It runs through your installed browser (Chrome / Chromium / Brave) using your secure login session.
+**ChatGPT Desktop (VTS)** allows you to run ChatGPT in a **native-like desktop window** on Linux without using Electron or any heavy framework.  
+It runs through your installed browser (**Chrome / Chromium / Brave**) using your secure login session.
 
 ---
 
@@ -23,11 +42,11 @@ It runs through your installed browser (Chrome / Chromium / Brave) using your se
 ---
 
 ### 📚 Documentation
-- [Installation Guide](Installation)
-- [Building from Source](Building-from-Source)
-- [Packaging](Packaging)
-- [FAQ & Troubleshooting](FAQ)
-- [Roadmap](Roadmap)
+- [🧩 Installation Guide](Installation)
+- [🏗️ Building from Source](Building-from-Source)
+- [📦 Packaging Overview](Packaging)
+- [❓ FAQ & Troubleshooting](FAQ)
+- [🗺️ Roadmap](Roadmap)
 
 ---
 
