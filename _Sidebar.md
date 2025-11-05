@@ -1,4 +1,4 @@
-## 🧠 ChatGPT Desktop — VTS Edition
+## 🧠 ChatGPT Desktop Linux — VTS Edition
 
 Welcome to the official documentation for **ChatGPT Desktop (Vishwanath Tec Systems Edition)**.  
 Navigate using the links below 👇
