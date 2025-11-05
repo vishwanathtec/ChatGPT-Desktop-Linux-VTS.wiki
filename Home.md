@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">🧠 ChatGPT Desktop — Vishwanath Tec Systems (VTS)</h1>
+<h1 align="center">🧠 ChatGPT Desktop - Vishwanath Tec Systems (VTS)</h1>
 
 <p align="center">
   <b>Lightweight • Privacy-Friendly • Linux-Native ChatGPT Launcher</b><br>
