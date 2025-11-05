@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">🧩 Installation Guide</h1>
+<h1 align="center">Installation Guide</h1>
 
 <p align="center">
   <b>Follow these instructions to install <i>ChatGPT Desktop (VTS Edition)</i> on your preferred Linux distribution.</b>
